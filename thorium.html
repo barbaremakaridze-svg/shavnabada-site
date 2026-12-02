@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>თორიუმი (Th)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f7f3ec;
+    color: #756b5c;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #80613b;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #e7ddcc;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #80613b;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #a68b62;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #80613b;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #e7ddcc;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(128, 97, 59, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #80613b;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #e7ddcc;
+}
+
+.facts-table th {
+    background: #efe6d6;
+    color: #80613b;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #756b5c;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<div class="info">
+
+<h1>თორიუმი (Th)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1829 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენი:</strong> იონს იაკობ ბერცელიუსი (Jöns Jacob Berzelius).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> თორიუმს სახელი სკანდინავიური ომის ღმერთის, თორის (Thor) პატივსაცემად ეწოდა.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> —
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+1829 წელს სტოკჰოლმში, სამეფო კაროლინსკის ინსტიტუტში მოღვაწე იონს იაკობ ბერცელიუსმა თორიუმი გამოყო ქანის ნიმუშიდან, რომელიც მას მოყვარულმა მინერალოგმა გაუგზავნა. ამ მინერალოგს ქანი ბრევიგის მახლობლად აღმოეჩინა და ევარაუდა, რომ იგი მანამდე აღწერილი არ იყო. აღმოჩნდა, რომ მინერალი თორიუმის სილიკატს წარმოადგენდა, რომელსაც დღეს თორიტი ეწოდება.
+</p>
+
+<p>
+ბერცელიუსმა თორიუმის ფტორიდის კალიუმთან გაცხელებით მეტალური თორიუმის ნიმუშიც მიიღო და დაადასტურა, რომ ეს ახალი მეტალი იყო.
+</p>
+
+<p>
+თორიუმის რადიოაქტიურობა პირველად 1898 წელს გერჰარდ შმიდტმა აღმოაჩინა, ხოლო ეს ფაქტი მარი კიურიმ დაადასტურა. ურანის მსგავსად, თორიუმიც დედამიწაზე მისი ხანგრძლივი ნახევარდაშლის პერიოდის მქონე იზოტოპების წყალობით შემორჩა.
+</p>
+
+<p>
+მათ შორის ყველაზე გავრცელებულია თორიუმ-232, რომლის ნახევარდაშლის პერიოდი 14 მილიარდი წელია.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>აქტინიდები</td>
+<td>დნობის ტემპერატურა</td>
+<td>1750°C, 3182°F, 2023 K</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>7</td>
+<td>დუღილის ტემპერატურა</td>
+<td>4785°C, 8645°F, 5058 K</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>f</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>11.7</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>90</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>232.038</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²³⁰Th, ²³²Th</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Rn] 6d² 7s²</td>
+<td>CAS ნომერი</td>
+<td>7440-29-1</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</div>
+
+<aside class="photo">
+
+<div>
+<img src="Thorium-L.jpg" alt="თორიუმი">
+<div class="photo-caption">თორიუმი (Th)</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 194931.png" alt="თორიუმის გამოსახულება">
+<div class="photo-caption">თორიუმის ატომური ნომერი — 90</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
