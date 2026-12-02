@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>გადოლინიუმი (Gd)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f1f6f0;
+    color: #657365;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #486b45;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #dbe5d7;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #486b45;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #83a17d;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #486b45;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #dbe5d7;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(72, 107, 69, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #486b45;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #dbe5d7;
+}
+
+.facts-table th {
+    background: #e3eddf;
+    color: #486b45;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #657365;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<div class="info">
+
+<h1>გადოლინიუმი (Gd)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1880 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენი:</strong> ჟან შარლ გალისარ დე მარინიაკი (Jean Charles Galissard de Marignac).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> გადოლინიუმს სახელი იოჰან გადოლინის (Johan Gadolin) პატივსაცემად ეწოდა.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> —
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+გადოლინიუმი 1880 წელს ჟენევაში შვეიცარიელმა ქიმიკოსმა, შარლ გალისარ დე მარინიაკმა აღმოაჩინა.
+</p>
+
+<p>
+მას დიდი ხნის განმავლობაში ეჭვი ჰქონდა, რომ კარლ მოსანდერის მიერ აღწერილი დიდიმიუმი ახალი ელემენტი კი არა, რამდენიმე ელემენტის ნარევი იყო. მისი ვარაუდი დადასტურდა მას შემდეგ, რაც პარიზში მოღვაწე მარკ დელაფონტენმა და პოლ-ემილ ლეკოკ დე ბუაბოდრანმა განაცხადეს, რომ დიდიმიუმის სპექტრული ხაზები იცვლებოდა იმის მიხედვით, თუ რომელი წყაროდან იყო იგი მიღებული.
+</p>
+
+<p>
+ჯერ კიდევ 1879 წელს მათ სამარსკიტის მინერალიდან მიღებული დიდიმიუმის ნიმუშისგან სამარიუმი გამოყვეს. ეს მინერალი ურალის მთებში მოიპოვებოდა.
+</p>
+
+<p>
+1880 წელს მარინიაკმა დიდიმიუმისგან კიდევ ერთი ახალი იშვიათმიწა ელემენტი გამოყო. 1886 წელს იგივე გააკეთა პოლ-ემილ ლეკოკ დე ბუაბოდრანმაც, რომელმაც ამ ელემენტს გადოლინიუმი უწოდა.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>ლანთანოიდები</td>
+<td>დნობის ტემპერატურა</td>
+<td>1313°C, 2395°F, 1586 K</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>6</td>
+<td>დუღილის ტემპერატურა</td>
+<td>3273°C, 5923°F, 3546 K</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>f</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>7.90</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>64</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>157.25</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>¹⁵⁸Gd</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Xe] 4f⁷ 5d¹ 6s²</td>
+<td>CAS ნომერი</td>
+<td>7440-54-2</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</div>
+
+<aside class="photo">
+
+<div>
+<img src="Gadolinium-L.jpg" alt="გადოლინიუმი">
+<div class="photo-caption">გადოლინიუმი (Gd)</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 193630.png" alt="გადოლინიუმის გამოსახულება">
+<div class="photo-caption">გადოლინიუმის ატომური ნომერი — 64</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
