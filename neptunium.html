@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ნეპტუნიუმი (Np)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #eff4f4;
+    color: #637477;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #3e6c70;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #d8e5e5;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #3e6c70;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #7c9da0;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #3e6c70;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #d8e5e5;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(62, 108, 112, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #3e6c70;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d8e5e5;
+}
+
+.facts-table th {
+    background: #e1eded;
+    color: #3e6c70;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #637477;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<div class="info">
+
+<h1>ნეპტუნიუმი (Np)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1940 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენები:</strong> ედვინ მაკმილანი და ფილიპ აბელსონი (Edwin McMillan and Philip Abelson).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> ნეპტუნიუმს სახელი პლანეტა ნეპტუნის (Neptune) პატივსაცემად ეწოდა.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> —
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+1934 წლის დასაწყისში იტალიელმა მეცნიერმა ენრიკო ფერმიმ სცადა 93-ე და 94-ე ელემენტების მიღება ურანის ნეიტრონებით დაბომბვის გზით და განაცხადა, რომ ეს შეძლო. იდა ტაკე-ნოდაკმა მისი განცხადება ეჭვქვეშ დააყენა. მან აღნიშნა, რომ ფერმის კვლევა სრულყოფილი არ იყო და სინამდვილეში მხოლოდ ურანის დაშლის პროდუქტები აღმოაჩინა. (ფერმიმ მართლაც აღმოაჩინა ბირთვული დაშლა, თუმცა მაშინ ამას ვერ მიხვდა.)
+</p>
+
+<p>
+1938 წელს ჰორია ჰულუბეიმ და ივეტ კოშუამ განაცხადეს, რომ 93-ე ელემენტი აღმოაჩინეს, თუმცა მათი განცხადებაც გააკრიტიკეს იმ მიზეზით, რომ 93-ე ელემენტი ბუნებაში არ გვხვდებოდა.
+</p>
+
+<p>
+ნეპტუნიუმი პირველად 1940 წელს მიიღეს კალიფორნიის შტატის ქალაქ ბერკლიში, ედვინ მაკმილანისა და ფილიპ აბელსონის მიერ. იგი წარმოიქმნა ურანის სამიზნის ნელი ნეიტრონებით დაბომბვის შედეგად. შემდეგ ამ ნიმუშმა უჩვეულო ბეტა-სხივები გამოსცა, რაც ახალი იზოტოპის არსებობაზე მიუთითებდა. აბელსონმა დაამტკიცა, რომ ნიმუში მართლაც ახალ ელემენტს შეიცავდა.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>აქტინიდები</td>
+<td>დნობის ტემპერატურა</td>
+<td>644°C, 1191°F, 917 K</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>7</td>
+<td>დუღილის ტემპერატურა</td>
+<td>3902°C, 7056°F, 4175 K</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>f</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>20.2</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>93</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>[237]</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²³⁷Np</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Rn] 5f⁴ 6d¹ 7s²</td>
+<td>CAS ნომერი</td>
+<td>7439-99-8</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</div>
+
+<aside class="photo">
+
+<div>
+<img src="Neptunium-L.jpg" alt="ნეპტუნიუმი">
+<div class="photo-caption">ნეპტუნიუმი (Np)</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 195517.png" alt="ნეპტუნიუმის გამოსახულება">
+<div class="photo-caption">ნეპტუნიუმის ატომური ნომერი — 93</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
