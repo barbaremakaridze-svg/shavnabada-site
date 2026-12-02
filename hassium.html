@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ჰასიუმი (Hs)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f0f5f1;
+    color: #647568;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #3e684d;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #d9e5dc;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #3e684d;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #789b80;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #3e684d;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #d9e5dc;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(62, 104, 77, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #3e684d;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d9e5dc;
+}
+
+.facts-table th {
+    background: #e2ede4;
+    color: #3e684d;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #647568;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<section class="info">
+
+<h1>ჰასიუმი (Hs)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1984 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენები:</strong> პეტერ არმბრუსტერი და გოტფრიდ მიუნცენბერგი (Peter Armbruster, Gottfried Münzenberg).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> სახელწოდება მომდინარეობს გერმანიის ფედერალური მიწის, ჰესენის (Hesse) სახელიდან, სადაც ჰასიუმი პირველად მიიღეს.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> ალოტროპული ფორმები ცნობილი არ არის.
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+ჰასიუმის 15 ცნობილი იზოტოპი არსებობს, რომელთა მასური რიცხვები 263-დან 277-მდე მერყეობს. მათ შორის ყველაზე ხანგრძლივი ნახევარდაშლის პერიოდი აქვს იზოტოპ 276-ს — 1,1 საათი.
+</p>
+
+<p>
+108-ე ელემენტის სინთეზის პირველი მცდელობა 1978 წელს რუსეთის გაერთიანებული ბირთვული კვლევების ინსტიტუტში (JINR), დუბნაში განხორციელდა. იური ოგანესიანისა და ვლადიმირ უტიონკოვის ხელმძღვანელობით მომუშავე გუნდმა რადიუმი კალციუმის ატომებით დაბომბა და 270-ე იზოტოპი მიიღო.
+</p>
+
+<p>
+1983 წელს მათ სხვა იზოტოპებიც მიიღეს:
+</p>
+
+<ul>
+<li>ბისმუტის მანგანუმით დაბომბვის შედეგად — 263-ე იზოტოპი;</li>
+<li>კალიფორნიუმის ნეონით დაბომბვის შედეგად — 270-ე იზოტოპი;</li>
+<li>ტყვიის რკინით დაბომბვის შედეგად — 264-ე იზოტოპი.</li>
+</ul>
+
+<p>
+1984 წელს გერმანიაში, დარმშტადტში მდებარე მძიმე იონების კვლევის ცენტრში (GSI), პეტერ არმბრუსტერისა და გოტფრიდ მიუნცენბერგის ხელმძღვანელობით მომუშავე გუნდმა ტყვია რკინის ატომებით დაბომბა და 265-ე იზოტოპის სინთეზი შეძლო.
+</p>
+
+<p>
+მათი კვლევის მონაცემები უფრო სარწმუნოდ მიიჩნიეს, ვიდრე JINR-ის შედეგები. ამიტომ ელემენტისთვის სახელის დარქმევის უფლება გერმანელ მეცნიერებს მიენიჭათ. მათ სახელწოდება ჰესენის ფედერალური მიწის პატივსაცემად შეარჩიეს, სადაც GSI მდებარეობს.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>8</td>
+<td>დნობის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>7</td>
+<td>დუღილის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>d</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>108</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>[269]</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²⁷⁰Hs</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Rn] 5f¹⁴ 6d⁶ 7s²</td>
+<td>CAS ნომერი</td>
+<td>54037-57-9</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</section>
+
+<aside class="photo">
+
+<div>
+<img src="Hassium-L.jpg" alt="ჰასიუმი">
+<div class="photo-caption">ჰასიუმის გამოსახულება</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 190231.png" alt="ჰასიუმის დამატებითი გამოსახულება">
+<div class="photo-caption">ჰასიუმის ატომური სიმბოლო და მონაცემები</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
