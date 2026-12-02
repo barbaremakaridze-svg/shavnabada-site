@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>აქტინიუმი (Ac)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f1f6f0;
+    color: #627361;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #426b43;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #d8e5d5;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #426b43;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #789675;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #426b43;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #d8e5d5;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(66, 107, 67, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #426b43;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d8e5d5;
+}
+
+.facts-table th {
+    background: #e2eddf;
+    color: #426b43;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #627361;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<section class="info">
+
+<h1>აქტინიუმი (Ac)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1899 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენი:</strong> ანდრე დებიერნი (André Debierne).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> სახელწოდება მომდინარეობს ბერძნული სიტყვიდან <i>actinos</i>, რაც სხივს ნიშნავს.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> ალოტროპული ფორმები ცნობილი არ არის.
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+აქტინიუმი 1899 წელს პარიზში ანდრე დებიერნმა აღმოაჩინა. მან ეს ელემენტი ურანის მადნიდან — პიჩბლენდისგან (ურანის ოქსიდი, U₃O₈) — გამოყო, რომელშიც აქტინიუმი ძალიან მცირე რაოდენობით გვხვდება.
+</p>
+
+<p>
+1902 წელს ფრიდრიხ ოტო გიზელმა დამოუკიდებლად გამოყო აქტინიუმი იმავე მინერალიდან. მან არ იცოდა, რომ ეს ელემენტი უკვე აღმოჩენილი იყო და მას „ემანიუმი“ (emanium) უწოდა.
+</p>
+
+<p>
+ურანის მადნებიდან გამოყოფილი აქტინიუმი აქტინიუმ-227-ის იზოტოპია, რომლის ნახევარდაშლის პერიოდი 21,7 წელს შეადგენს. ბუნებაში ის გვხვდება იზოტოპების იმ ჯაჭვის ერთ-ერთ წევრად, რომელიც ურან-235-ის რადიოაქტიური დაშლის შედეგად წარმოიქმნება.
+</p>
+
+<p>
+ერთი ტონა პიჩბლენდი დაახლოებით 150 მილიგრამ აქტინიუმს შეიცავს.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>აქტინიდები</td>
+<td>დნობის ტემპერატურა</td>
+<td>1050°C</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>7</td>
+<td>დუღილის ტემპერატურა</td>
+<td>3200°C</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>d</td>
+<td>სიმკვრივე</td>
+<td>10 გ/სმ³</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>89</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>[227]</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²²⁷Ac</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Rn] 6d¹ 7s²</td>
+<td>CAS ნომერი</td>
+<td>7440-34-8</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</section>
+
+<aside class="photo">
+
+<div>
+<img src="Actinium-L.jpg" alt="აქტინიუმის გამოსახულება">
+<div class="photo-caption">აქტინიუმი (Actinium)</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 185149.png" alt="აქტინიუმის დამატებითი გამოსახულება">
+<div class="photo-caption">აქტინიუმის გამოსახულება</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
