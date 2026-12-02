@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ასტატი (At)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #eff3f8;
+    color: #647386;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #385777;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #d9e2ec;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #385777;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #718da9;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #385777;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #d9e2ec;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(56, 87, 119, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #385777;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d9e2ec;
+}
+
+.facts-table th {
+    background: #e1eaf3;
+    color: #385777;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #647386;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<section class="info">
+
+<h1>ასტატი (At)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1940 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენები:</strong> დეილ რ. კორსონი, კენეთ როს მაკენზი და ემილიო სეგრე.
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> სახელწოდება მომდინარეობს ბერძნული სიტყვიდან „astatos“, რაც „არამდგრადს“ ნიშნავს.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> ასტატის ალოტროპული ფორმები სრულად შესწავლილი არ არის.
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">
+ისტორია ▼
+</button>
+
+<button class="toggle-button" id="factsButton" aria-expanded="false">
+ფაქტები ▼
+</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+1939 წელს ორი სამეცნიერო ჯგუფი ახლოს იყო ამ ელემენტის აღმოჩენასთან მინერალების ნიმუშების შესწავლისას.
+</p>
+
+<p>
+ჰორია ჰულუბეიმ და ივეტ კოშუამ მინერალების ნიმუშები მაღალი გარჩევადობის რენტგენული აპარატით გააანალიზეს და იფიქრეს, რომ ასტატი აღმოაჩინეს. ამავე დროს, ვალტერ მინდეერმა რადიუმის რადიოაქტიურობა შეისწავლა და ივარაუდა, რომ მასში კიდევ ერთი ელემენტი იყო წარმოდგენილი. ჩატარებული ქიმიური ცდების შედეგად მან დაასკვნა, რომ ეს ელემენტი იოდის მსგავსი იყო.
+</p>
+
+<p>
+85-ე ელემენტი პირველად დამაჯერებლად 1940 წელს კალიფორნიის უნივერსიტეტში მიიღეს. ეს შეძლეს მეცნიერებმა დეილ რ. კორსონმა, კენეთ როს მაკენზიმ და ემილიო სეგრემ. მათ ასტატი ბისმუტის ალფა-ნაწილაკებით დაბომბვის შედეგად მიიღეს.
+</p>
+
+<p>
+მიუხედავად იმისა, რომ მეცნიერებმა აღმოჩენის შესახებ განაცხადეს, კვლევის გაგრძელება ვერ შეძლეს. ამის მიზეზი მეორე მსოფლიო ომი და მანჰეტენის პროექტი იყო, რომელმაც რადიოაქტიური მასალების მკვლევართა დიდი ნაწილი ბირთვული იარაღის შექმნისკენ მიმართა.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>17</td>
+<td>დნობის ტემპერატურა</td>
+<td>300°C</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>6</td>
+<td>დუღილის ტემპერატურა</td>
+<td>350°C</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>p</td>
+<td>სიმკვრივე</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>85</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>[210]</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი (სავარაუდოდ)</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²¹⁰At, ²¹¹At</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁵</td>
+<td>CAS ნომერი</td>
+<td>7440-68-8</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</section>
+
+<aside class="photo">
+
+<div>
+<img src="Astatine-L.jpg" alt="ასტატის გამოსახულება">
+<div class="photo-caption">ასტატი</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 184354.png" alt="ასტატის მეორე გამოსახულება">
+<div class="photo-caption">ასტატის გამოსახულება</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
