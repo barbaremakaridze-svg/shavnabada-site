@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>სამარიუმი (Sm)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f0f5f2;
+    color: #64746b;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #426b55;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #d9e5dd;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #426b55;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #7d9b87;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #426b55;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #d9e5dd;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(66, 107, 85, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #426b55;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d9e5dd;
+}
+
+.facts-table th {
+    background: #e2ece5;
+    color: #426b55;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #64746b;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<div class="info">
+
+<h1>სამარიუმი (Sm)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1879 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენი:</strong> პოლ-ემილ ლეკოკ დე ბუაბოდრანი (Paul-Émile Lecoq de Boisbaudran).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> სახელწოდება მომდინარეობს მინერალ სამარსკიტისგან (Samarskite), რომლისგანაც ელემენტი პირველად გამოყვეს.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> —
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+სამარიუმი ერთ-ერთი იშვიათმიწა ელემენტია, რომელსაც ასევე ლანთანოიდებს მიაკუთვნებენ. XIX საუკუნეში ეს ელემენტები ქიმიკოსებს დიდ თავსატეხს უქმნიდა.
+</p>
+
+<p>
+სამარიუმის ისტორია 1803 წელს ცერიუმის აღმოჩენით დაიწყო. მეცნიერები ვარაუდობდნენ, რომ ცერიუმი სხვა ლითონებსაც შეიცავდა. 1839 წელს კარლ მოსანდერმა განაცხადა, რომ მისგან ლანთანიუმი და დიდიმიუმი მიიღო. ლანთანიუმის შემთხვევაში ის მართალი იყო, თუმცა დიდიმიუმის შესახებ მისი დასკვნა მცდარი აღმოჩნდა.
+</p>
+
+<p>
+1879 წელს პოლ-ემილ ლეკოკ დე ბუაბოდრანმა მინერალ სამარსკიტისგან დიდიმიუმი გამოყო. შემდეგ მან დიდიმიუმის ნიტრატის ხსნარი მოამზადა და მას ამონიუმის ჰიდროქსიდი დაუმატა. შენიშნა, რომ წარმოქმნილი ნალექი ორ ეტაპად გამოიყოფოდა.
+</p>
+
+<p>
+მან ყურადღება პირველ ნალექზე გაამახვილა და მისი სპექტრი შეისწავლა. კვლევამ გამოავლინა, რომ ეს ახალი ელემენტი — სამარიუმი იყო.
+</p>
+
+<p>
+მოგვიანებით სამარიუმისგან კიდევ ორი იშვიათმიწა ელემენტი გამოიყო: 1886 წელს — გადოლინიუმი, ხოლო 1901 წელს — ევროპიუმი.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>ლანთანოიდები</td>
+<td>დნობის ტემპერატურა</td>
+<td>1072°C, 1962°F, 1345 K</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>6</td>
+<td>დუღილის ტემპერატურა</td>
+<td>1794°C, 3261°F, 2067 K</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>f</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>7.52</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>62</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>150.36</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>¹⁵²Sm</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Xe] 4f⁶ 6s²</td>
+<td>CAS ნომერი</td>
+<td>7440-19-9</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</div>
+
+<aside class="photo">
+
+<div>
+<img src="Samarium-L.jpg" alt="სამარიუმი">
+<div class="photo-caption">სამარიუმი (Sm)</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 193327.png" alt="სამარიუმის გამოსახულება">
+<div class="photo-caption">სამარიუმის ატომური ნომერი — 62</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
