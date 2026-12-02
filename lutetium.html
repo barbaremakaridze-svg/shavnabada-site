@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ლუტეციუმი (Lu)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f0f5f4;
+    color: #63736f;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #416b65;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #d9e5e1;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #416b65;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #7e9d96;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #416b65;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #d9e5e1;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(65, 107, 101, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #416b65;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d9e5e1;
+}
+
+.facts-table th {
+    background: #e2eeea;
+    color: #416b65;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #63736f;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<div class="info">
+
+<h1>ლუტეციუმი (Lu)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1907 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენები:</strong> ჟორჟ ურბენი (Georges Urbain), რომელმაც ელემენტი საფრანგეთის ქალაქ პარიზში აღმოაჩინა, და ჩარლზ ჯეიმსი (Charles James), რომელმაც იგი დამოუკიდებლად აღმოაჩინა აშშ-ის ნიუ-ჰემფშირის შტატში.
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> სახელწოდება მომდინარეობს პარიზის რომაული სახელწოდებიდან — „Lutetia“.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> —
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+ლუტეციუმის აღმოჩენის პატივი სორბონის უნივერსიტეტის მკვლევარს, ჟორჟ ურბენს მიეკუთვნება, რადგან მან პირველმა გამოაქვეყნა ინფორმაცია ამ ელემენტის აღმოჩენის შესახებ.
+</p>
+
+<p>
+მისი ისტორია 1794 წელს იტრიუმის აღმოჩენით დაიწყო. იტრიუმისგან მოგვიანებით რამდენიმე სხვა ელემენტი — იშვიათმიწა ელემენტები, ანუ ლანთანოიდები, გამოყვეს. ამ პროცესში პირველი იყო 1843 წელს აღმოჩენილი ერბიუმი, ხოლო ბოლო — 1907 წელს აღმოჩენილი ლუტეციუმი.
+</p>
+
+<p>
+სხვა ქიმიკოსებიც, კერძოდ, გერმანიაში მომუშავე კარლ აუერი და აშშ-ში მოღვაწე ჩარლზ ჯეიმსი, თითქმის იმავე აღმოჩენას აკეთებდნენ.
+</p>
+
+<p>
+ჩარლზ ჯეიმსი ნიუ-ჰემფშირის უნივერსიტეტში მუშაობდა და ჟორჟ ურბენზე ადრე შეძლო ახალი ლითონის საკმაოდ დიდი რაოდენობით მიღება, თუმცა თავისი კვლევის გამოქვეყნება გადადო.
+</p>
+
+<p>
+სუფთა ლუტეციუმის ლითონის ნიმუში მხოლოდ 1953 წელს მიიღეს.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>ლანთანოიდები</td>
+<td>დნობის ტემპერატურა</td>
+<td>1663°C, 3025°F, 1936 K</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>6</td>
+<td>დუღილის ტემპერატურა</td>
+<td>3402°C, 6156°F, 3675 K</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>f</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>9.84</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>71</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>174.967</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>¹⁷⁵Lu</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Xe] 4f¹⁴ 5d¹ 6s²</td>
+<td>CAS ნომერი</td>
+<td>7439-94-3</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</div>
+
+<aside class="photo">
+
+<div>
+<img src="Lutetium-L.jpg" alt="ლუტეციუმი">
+<div class="photo-caption">ლუტეციუმი (Lu)</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 194737.png" alt="ლუტეციუმის გამოსახულება">
+<div class="photo-caption">ლუტეციუმის ატომური ნომერი — 71</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
