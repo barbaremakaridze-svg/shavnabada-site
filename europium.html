@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ევროპიუმი (Eu)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f0f5f5;
+    color: #627475;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #3e7072;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #d8e5e5;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #3e7072;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #7c9d9e;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #3e7072;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #d8e5e5;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(62, 112, 114, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #3e7072;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d8e5e5;
+}
+
+.facts-table th {
+    background: #e1eded;
+    color: #3e7072;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #627475;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<div class="info">
+
+<h1>ევროპიუმი (Eu)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1901 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენი:</strong> ეჟენ-ანატოლ დემარსე (Eugène-Anatole Demarçay).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> ევროპიუმს სახელი ევროპის (Europe) პატივსაცემად ეწოდა.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> —
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+ევროპიუმის აღმოჩენის ისტორია იშვიათმიწა ელემენტების, ანუ ლანთანოიდების, შესწავლის რთული პროცესის ნაწილია.
+</p>
+
+<p>
+ეს ისტორია 1803 წელს ცერიუმის აღმოჩენით დაიწყო. 1839 წელს კარლ მოსანდერმა მისგან ორი სხვა ელემენტი გამოყო: ლანთანიუმი და ნივთიერება, რომელსაც მან დიდიმიუმი უწოდა. მოგვიანებით, 1879 წელს, კარლ აუერმა დაადგინა, რომ დიდიმიუმი სინამდვილეში ორი იშვიათმიწა ელემენტის — პრაზეოდიმიუმისა და ნეოდიმიუმის — ნარევი იყო.
+</p>
+
+<p>
+თუმცა დიდიმიუმი კიდევ ერთ იშვიათ ლითონს — სამარიუმს შეიცავდა, რომელიც პოლ-ემილ ლეკოკ დე ბუაბოდრანმა გამოყო. თავად სამარიუმიც ჯერ კიდევ მინარევებს შეიცავდა.
+</p>
+
+<p>
+1886 წელს ჟან შარლ გალისარ დე მარინიაკმა მისგან გადოლინიუმი გამოყო, თუმცა აღმოჩენების ისტორია ამით არ დასრულებულა.
+</p>
+
+<p>
+1901 წელს ეჟენ-ანატოლ დემარსემ სამარიუმ-მაგნიუმის ნიტრატის მრავალჯერადი კრისტალიზაცია ჩაატარა და კიდევ ერთი ახალი ელემენტი — ევროპიუმი გამოყო.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>ლანთანოიდები</td>
+<td>დნობის ტემპერატურა</td>
+<td>822°C, 1512°F, 1095 K</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>6</td>
+<td>დუღილის ტემპერატურა</td>
+<td>1529°C, 2784°F, 1802 K</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>f</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>5.24</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>63</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>151.964</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>¹⁵³Eu</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Xe] 4f⁷ 6s²</td>
+<td>CAS ნომერი</td>
+<td>7440-53-1</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</div>
+
+<aside class="photo">
+
+<div>
+<img src="Europium-L.jpg" alt="ევროპიუმი">
+<div class="photo-caption">ევროპიუმი (Eu)</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 193454.png" alt="ევროპიუმის გამოსახულება">
+<div class="photo-caption">ევროპიუმის ატომური ნომერი — 63</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
