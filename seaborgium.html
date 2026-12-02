@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>სიბორგიუმი (Sg)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f1f3f7;
+    color: #657080;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #405477;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #dce2eb;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #405477;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #7789a9;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #405477;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #dce2eb;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(64, 84, 119, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #405477;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #dce2eb;
+}
+
+.facts-table th {
+    background: #e3e9f2;
+    color: #405477;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #657080;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<section class="info">
+
+<h1>სიბორგიუმი (Sg)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1974 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენი:</strong> ალბერტ გიორსო და მისი კოლეგები (Albert Ghiorso and colleagues).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> სიბორგიუმს სახელი გლენ თეოდორ სიბორგის (Glenn T. Seaborg) პატივსაცემად ეწოდა. მას მნიშვნელოვანი წვლილი მიუძღვის რამდენიმე ტრანსურანული ელემენტის მიღებაში.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> ალოტროპული ფორმები ცნობილი არ არის.
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+1970 წელს ალბერტ გიორსოს ხელმძღვანელობით მომუშავე გუნდმა კალიფორნიის ლოურენს ბერკლის ეროვნულ ლაბორატორიაში (LBNL) კალიფორნიუმი ჟანგბადის ატომებით დაბომბა და 106-ე ელემენტის 263-ე იზოტოპის მიღება შეძლო.
+</p>
+
+<p>
+1974 წელს გიორგი ფლიოროვისა და იური ოგანესიანის ხელმძღვანელობით მომუშავე გუნდმა რუსეთის გაერთიანებულ ბირთვული კვლევების ინსტიტუტში (JINR) ტყვია ქრომის ატომებით დაბომბა და 259-ე და 260-ე იზოტოპები მიიღო.
+</p>
+
+<p>
+1974 წლის სექტემბერში გიორსოს ხელმძღვანელობით მომუშავე გუნდმა LBNL-ში კალიფორნიუმის ჟანგბადით დაბომბვის შედეგად კვლავ მიიღო 263-ე იზოტოპი, რომლის ნახევარდაშლის პერიოდი 0,8 წამს შეადგენდა.
+</p>
+
+<p>
+მოგვიანებით ამ მეთოდით სიბორგიუმის რამდენიმე ატომიც მიიღეს. ამ მეთოდით დაახლოებით საათში ერთი სიბორგიუმის ატომის მიღება იყო შესაძლებელი.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>6</td>
+<td>დნობის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>7</td>
+<td>დუღილის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>d</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>106</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>[269]</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²⁷¹Sg</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Rn] 5f¹⁴ 6d⁴ 7s²</td>
+<td>CAS ნომერი</td>
+<td>54038-81-2</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</section>
+
+<aside class="photo">
+
+<div>
+<img src="Seaborgium-L.jpg" alt="სიბორგიუმი">
+<div class="photo-caption">სიბორგიუმის გამოსახულება</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 185735.png" alt="სიბორგიუმის დამატებითი გამოსახულება">
+<div class="photo-caption">სიბორგიუმის ატომური სიმბოლო და მონაცემები</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
