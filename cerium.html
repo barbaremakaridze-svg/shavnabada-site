@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ცერიუმი (Ce)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f0f5f4;
+    color: #637571;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #3e7067;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #d8e6e2;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #3e7067;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #7c9f96;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #3e7067;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #d8e6e2;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(62, 112, 103, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #3e7067;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d8e6e2;
+}
+
+.facts-table th {
+    background: #e2eeea;
+    color: #3e7067;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #637571;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<div class="info">
+
+<h1>ცერიუმი (Ce)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1803 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენები:</strong> იონს იაკობ ბერცელიუსი (Jöns Jacob Berzelius) და ვილჰელმ ჰისინგერი (Wilhelm Hisinger).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> ცერიუმს სახელი ასტეროიდ ცერესის (Ceres) პატივსაცემად ეწოდა. თავის მხრივ, ასტეროიდს სახელი რომაული მიწათმოქმედების ქალღმერთის პატივსაცემად დაერქვა.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> —
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+ცერიუმი პირველად იონს ბერცელიუსმა და ვილჰელმ ჰისინგერმა 1803–1804 წლების ზამთარში აღმოაჩინეს. დაახლოებით იმავე პერიოდში მარტინ კლაპროტმაც დამოუკიდებლად აღმოაჩინა ეს ელემენტი.
+</p>
+
+<p>
+მიუხედავად იმისა, რომ ცერიუმი ლანთანოიდების (ე.წ. იშვიათმიწა ელემენტების) 14 ელემენტიდან ერთ-ერთია, მისი აღმოჩენა ამ ჯგუფის სხვა ელემენტებისგან დამოუკიდებლად მოხდა.
+</p>
+
+<p>
+არსებობს მინერალები, რომლებიც თითქმის მთლიანად ცერიუმის მარილებისგან შედგება. ერთ-ერთი მათგანია ცერიტი — ცერიუმის სილიკატური მინერალი. ამ მინერალის ნატეხი 1751 წელს შვედეთის ვესტმანლანდის მაღაროში აქსელ კრონსტედტმა აღმოაჩინა. მან ნიმუში კარლ შიელეს ანალიზისთვის გაუგზავნა, თუმცა შიელემ ვერ გააცნობიერა, რომ ეს ახალი ელემენტი იყო. 1803 წელს ბერცელიუსმა და ჰისინგერმა ნიმუში თავად შეისწავლეს და დაამტკიცეს, რომ იგი ახალ ელემენტს შეიცავდა.
+</p>
+
+<p>
+მხოლოდ 1875 წელს შეძლეს უილიამ ჰილებრანდმა და თომას ნორტონმა სუფთა ცერიუმის მიღება. ამისთვის მათ გამდნარ ცერიუმის ქლორიდში ელექტრული დენი გაატარეს.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>ლანთანოიდები</td>
+<td>დნობის ტემპერატურა</td>
+<td>799°C, 1470°F, 1072 K</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>6</td>
+<td>დუღილის ტემპერატურა</td>
+<td>3443°C, 6229°F, 3716 K</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>f</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>6,77</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>58</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>140,116</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>¹⁴⁰Ce</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Xe] 4f¹ 5d¹ 6s²</td>
+<td>CAS ნომერი</td>
+<td>7440-45-1</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</div>
+
+<aside class="photo">
+
+<div>
+<img src="Cerium-L.jpg" alt="ცერიუმი">
+<div class="photo-caption">ცერიუმი (Ce)</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 192553.png" alt="ცერიუმის გამოსახულება">
+<div class="photo-caption">ცერიუმის ატომური ნომერი — 58</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
