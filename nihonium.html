@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ნიჰონიუმი (Nh)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f1f5f2;
+    color: #657568;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #426b50;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #d9e5dc;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #426b50;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #7e9c86;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #426b50;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #d9e5dc;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(66, 107, 80, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #426b50;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d9e5dc;
+}
+
+.facts-table th {
+    background: #e3ede5;
+    color: #426b50;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #657568;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<section class="info">
+
+<h1>ნიჰონიუმი (Nihonium)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 2004 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენები:</strong> იაპონიის ფიზიკური და ქიმიური კვლევების ინსტიტუტის (RIKEN) მეცნიერები.
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> ნიჰონიუმის სახელწოდება იაპონიის იაპონურ სახელწოდებას — „ნიჰონს“ (Nihon) უკავშირდება.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> მონაცემი მითითებული არ არის.
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+ნიჰონიუმის აღმოჩენა იაპონიის ფიზიკური და ქიმიური კვლევების ინსტიტუტის (RIKEN) მეცნიერებს ეკუთვნით. აღმოჩენა ატომური ნომრით 113 მქონე ელემენტს ეხებოდა. საერთაშორისო სუფთა და გამოყენებითი ქიმიის კავშირმა (IUPAC) ეს აღმოჩენა 2015 წელს ოფიციალურად დაადასტურა.
+</p>
+
+<p>
+დამატებითი ინფორმაციის მიღების შემდეგ ეს ისტორიული ჩანაწერი განახლდება.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ძირითადი მახასიათებლები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>13</td>
+<td>დნობის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>7</td>
+<td>დუღილის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>p</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>113</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>[286]</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²⁸⁶Nh</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p¹</td>
+<td>CAS ნომერი</td>
+<td>54084-70-7</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</section>
+
+<aside class="photo">
+
+<div>
+<img src="Nihonium-L.jpg" alt="ნიჰონიუმი">
+<div class="photo-caption">Nh — ნიჰონიუმი | ატომური ნომერი: 113 | ატომური მასა: [286]</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 191345.png" alt="ნიჰონიუმის დამატებითი გამოსახულება">
+<div class="photo-caption">ნიჰონიუმის გამოსახულება</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
