@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>მეიტნერიუმი (Mt)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f3f0f6;
+    color: #6e6678;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #604b78;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #e0d9e8;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #604b78;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #9181a5;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #604b78;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #e0d9e8;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(96, 75, 120, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #604b78;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #e0d9e8;
+}
+
+.facts-table th {
+    background: #e9e3ef;
+    color: #604b78;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #6e6678;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<section class="info">
+
+<h1>მეიტნერიუმი (Mt)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1982 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენები:</strong> პეტერ არმბრუსტერი, გოტფრიდ მიუნცენბერგი და მათი კოლეგები (Peter Armbruster, Gottfried Münzenberg and colleagues).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> მეიტნერიუმს სახელი ავსტრიელი ფიზიკოსის, ლიზე მეიტნერის (Lise Meitner) პატივსაცემად ეწოდა.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> ალოტროპული ფორმები ცნობილი არ არის.
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+მეიტნერიუმის 7 იზოტოპია ცნობილი, რომელთა მასური რიცხვები 266-დან 279-მდე მერყეობს. მათ შორის ყველაზე ხანგრძლივი ნახევარდაშლის პერიოდი აქვს 278-ე იზოტოპს — 8 წამი.
+</p>
+
+<p>
+მეიტნერიუმი პირველად 1982 წელს გერმანიის ბირთვული კვლევების ცენტრში (Gesellschaft für Schwerionenforschung — GSI) მიიღეს. ექსპერიმენტს პეტერ არმბრუსტერი და გოტფრიდ მიუნცენბერგი ხელმძღვანელობდნენ.
+</p>
+
+<p>
+მეცნიერებმა ბისმუტის სამიზნე აჩქარებული რკინის იონებით დაბომბეს. ერთი კვირის შემდეგ მათ 109-ე ელემენტის, 266-ე იზოტოპის მხოლოდ ერთი ატომის აღმოჩენა შეძლეს.
+</p>
+
+<p>
+ეს ატომი 5 მილიწამის შემდეგ რადიოაქტიურად დაიშალა.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>9</td>
+<td>დნობის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>7</td>
+<td>დუღილის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>d</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>109</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>[278]</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²⁷⁶Mt</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Rn] 5f¹⁴ 6d⁷ 7s²</td>
+<td>CAS ნომერი</td>
+<td>54038-01-6</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</section>
+
+<aside class="photo">
+
+<div>
+<img src="Meitnerium-L.jpg" alt="მეიტნერიუმი">
+<div class="photo-caption">მეიტნერიუმის გამოსახულება</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 190421.png" alt="მეიტნერიუმის დამატებითი გამოსახულება">
+<div class="photo-caption">მეიტნერიუმის ატომური სიმბოლო და მონაცემები</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
