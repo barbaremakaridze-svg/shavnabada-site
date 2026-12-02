@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>რადონი (Rn)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f2f0f5;
+    color: #6d6878;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #59466f;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #ded9e6;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #59466f;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #88799e;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #59466f;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #ded9e6;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(89, 70, 111, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #59466f;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ded9e6;
+}
+
+.facts-table th {
+    background: #e8e3ee;
+    color: #59466f;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #6d6878;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<section class="info">
+
+<h1>რადონი (Rn)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1900 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენი:</strong> ფრიდრიხ ერნსტ დორნი (Friedrich Ernst Dorn).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> სახელწოდება მომდინარეობს რადიუმისგან, რადგან რადონი პირველად რადიუმის რადიოაქტიური დაშლის დროს გამოყოფილ აირად აღმოაჩინეს.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> ალოტროპული ფორმები ცნობილი არ არის.
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">
+ისტორია ▼
+</button>
+
+<button class="toggle-button" id="factsButton" aria-expanded="false">
+ფაქტები ▼
+</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+1899 წელს ერნესტ რეზერფორდმა და რობერტ ბ. ოუენსმა აღმოაჩინეს რადიოაქტიური აირი, რომელიც თორიუმიდან გამოიყოფოდა. იმავე წელს პიერ და მარი კიურებმა რადიუმიდან გამომავალი რადიოაქტიური აირი აღმოაჩინეს.
+</p>
+
+<p>
+1900 წელს გერმანიის ქალაქ ჰალეში მოღვაწე ფრიდრიხ ერნსტ დორნმა შენიშნა, რომ რადიუმის შემცველ ამპულებში აირი გროვდებოდა. სინამდვილეში, ისინი რადონს აკვირდებოდნენ. რადიუმიდან გამოყოფილი აირი იყო რადონ-222-ის იზოტოპი, რომლის ნახევარდაშლის პერიოდია 3,8 დღე. ეს სწორედ ის იზოტოპი იყო, რომელიც კიურებმა აღმოაჩინეს. რეზერფორდის მიერ აღმოჩენილი რადონი კი რადონ-220 იყო, რომლის ნახევარდაშლის პერიოდი 56 წამს შეადგენს.
+</p>
+
+<p>
+1900 წელს რეზერფორდმა ახალი აირის შესწავლა დაიწყო და დაამტკიცა, რომ შესაძლებელი იყო მისი სითხედ გარდაქმნა. 1908 წელს ლონდონის საუნივერსიტეტო კოლეჯში მომუშავე უილიამ რამზიმ და რობერტ უიტლოუ-გრეიმ რადონის საკმარისი რაოდენობის შეგროვება შეძლეს, რათა მისი თვისებები შეესწავლათ. მათ დაასკვნეს, რომ რადონი იმ დროისთვის ცნობილი ყველაზე მძიმე აირი იყო.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>18</td>
+<td>დნობის ტემპერატურა</td>
+<td>−71°C</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>6</td>
+<td>დუღილის ტემპერატურა</td>
+<td>−61.7°C</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>p</td>
+<td>სიმკვრივე</td>
+<td>0.009074 გ/სმ³</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>86</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>[222]</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>აირი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²¹¹Rn, ²²⁰Rn, ²²²Rn</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁶</td>
+<td>CAS ნომერი</td>
+<td>10043-92-2</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</section>
+
+<aside class="photo">
+
+<div>
+<img src="Radon-L.jpg" alt="რადონის გამოსახულება">
+<div class="photo-caption">რადონი</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 184531.png" alt="რადონის მეორე გამოსახულება">
+<div class="photo-caption">რადონის გამოსახულება</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
