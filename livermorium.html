@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ლივერმორიუმი (Lv)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f3f1f7;
+    color: #6c6678;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #655080;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #dfd9e9;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #655080;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #8c7ba8;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #655080;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #dfd9e9;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(101, 80, 128, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #655080;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #dfd9e9;
+}
+
+.facts-table th {
+    background: #eae4f1;
+    color: #655080;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #6c6678;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<div class="info">
+
+<h1>ლივერმორიუმი (Lv)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 2000 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენები:</strong> რუსეთის ქალაქ დუბნაში მდებარე ბირთვული კვლევების გაერთიანებული ინსტიტუტისა (JINR) და აშშ-ის კალიფორნიის შტატში მდებარე ლოურენს ლივერმორის ეროვნული ლაბორატორიის მეცნიერები.
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> ლივერმორიუმს სახელი ლოურენს ლივერმორის ეროვნული ლაბორატორიის (Lawrence Livermore National Laboratory) პატივსაცემად ეწოდა.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> —
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+ლივერმორიუმის ოთხი იზოტოპია მიღებული, რომელთა მასური რიცხვებია 290-დან 293-მდე. ყველაზე ხანგრძლივი სიცოცხლისუნარიანობით ²⁹³Lv გამოირჩევა — მისი ნახევარდაშლის პერიოდი 61 მილიწამია.
+</p>
+
+<p>
+116-ე ელემენტის მიღების რამდენიმე მცდელობა წარუმატებელი აღმოჩნდა. საბოლოოდ, 2000 წელს რუსეთის ბირთვული კვლევების გაერთიანებული ინსტიტუტის (JINR) მკვლევრებმა, იური ოგანესიანის, ვლადიმერ უტიონკოვისა და კენტონ მუდის ხელმძღვანელობით, ელემენტი აღმოაჩინეს. ვინაიდან აღმოჩენა შესაძლებელი გახდა აშშ-ის ლოურენს ლივერმორის ეროვნული ლაბორატორიის (LLNL) მიერ მოწოდებული მნიშვნელოვანი სამიზნე მასალის გამოყენებით, გადაწყდა, რომ ახალ ელემენტს ამ ლაბორატორიის პატივსაცემად დაერქმეოდა სახელი.
+</p>
+
+<p>
+1999 წელს კალიფორნიის ლოურენს ბერკლის ეროვნულმა ლაბორატორიამ 116-ე ელემენტის აღმოჩენის შესახებ განაცხადა. მოგვიანებით გაირკვა, რომ ერთ-ერთმა მეცნიერმა აღმოჩენის დამადასტურებელი მონაცემები გააყალბა, რის გამოც ეს განცხადება უკან გაიწვიეს.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>16</td>
+<td>დნობის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>7</td>
+<td>დუღილის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>p</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>116</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>[293]</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²⁹³Lv</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁴</td>
+<td>CAS ნომერი</td>
+<td>54100-71-9</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</div>
+
+<aside class="photo">
+
+<div>
+<img src="Livermorium-L.jpg" alt="ლივერმორიუმი">
+<div class="photo-caption">ლივერმორიუმი (Lv)</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 192002.png" alt="ლივერმორიუმის გამოსახულება">
+<div class="photo-caption">ლივერმორიუმის ატომური ნომერი — 116</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
