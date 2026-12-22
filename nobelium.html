@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ნობელიუმი (No)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    font-family: Arial, "Noto Sans Georgian", sans-serif;
+    background: #f1f2f8;
+    color: #686b80;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 40px;
+    align-items: start;
+}
+
+.info {
+    min-width: 0;
+}
+
+h1 {
+    color: #555b87;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.fact {
+    padding: 13px 0;
+    border-bottom: 1px solid #dedfed;
+    line-height: 1.6;
+}
+
+.fact strong {
+    color: #555b87;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.toggle-button {
+    border: none;
+    background: #858bb3;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    background: #555b87;
+}
+
+.details {
+    display: none;
+    background: white;
+    padding: 22px;
+    border: 1px solid #dedfed;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(85, 91, 135, 0.08);
+}
+
+.details.show {
+    display: block;
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details h2 {
+    color: #555b87;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #dedfed;
+}
+
+.facts-table th {
+    background: #e7e8f2;
+    color: #555b87;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-caption {
+    text-align: center;
+    color: #686b80;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        max-width: 450px;
+        margin: auto;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="content">
+
+<div class="info">
+
+<h1>ნობელიუმი (No)</h1>
+
+<div class="fact">
+<strong>აღმოჩენის თარიღი:</strong> 1963 წელი.
+</div>
+
+<div class="fact">
+<strong>აღმომჩენები:</strong> გიორგი ფლიოროვი და მისი კოლეგები, მოსკოვთან ახლოს მდებარე ქალაქ დუბნაში (რუსეთი), ასევე დამოუკიდებლად — ალბერტ გიორსო და მისი კოლეგები, კალიფორნიის შტატის ქალაქ ბერკლიში (აშშ).
+</div>
+
+<div class="fact">
+<strong>სახელწოდების წარმოშობა:</strong> ნობელიუმს სახელი ალფრედ ნობელის პატივსაცემად ეწოდა. ის ნობელის პრემიის დამფუძნებელი იყო.
+</div>
+
+<div class="fact">
+<strong>ალოტროპები:</strong> —
+</div>
+
+<div class="buttons">
+<button class="toggle-button" id="historyButton" aria-expanded="false">ისტორია ▼</button>
+<button class="toggle-button" id="factsButton" aria-expanded="false">ფაქტები ▼</button>
+</div>
+
+<div class="details" id="history">
+
+<h2>აღმოჩენის ისტორია</h2>
+
+<p>
+ნობელიუმის აღმოჩენის ისტორია დაპირისპირებით ხასიათდება.
+</p>
+
+<p>
+1956 წელს მოსკოვის ატომური ენერგიის ინსტიტუტში გიორგი ფლიოროვის ხელმძღვანელობით მომუშავე ჯგუფმა პლუტონიუმი ჟანგბადით დაბომბა და 102-ე ელემენტის 252-ე იზოტოპის ატომები მიიღო. თუმცა მათ ამ წარმატების შესახებ ინფორმაცია არ გამოაქვეყნეს.
+</p>
+
+<p>
+1957 წელს სტოკჰოლმის ფიზიკის ნობელის ინსტიტუტმა გამოაცხადა, რომ კურიუმის ნახშირბადით დაბომბვის შედეგად 253-ე იზოტოპი მიიღო. 1958 წელს კი ლოურენს ბერკლის ლაბორატორიის (LBL) მკვლევარმა ალბერტ გიორსომ განაცხადა, რომ მისმა ჯგუფმა კურიუმის ნახშირბადით დაბომბვის შედეგად 254-ე იზოტოპი მიიღო. ამ განცხადებებს რუსი მეცნიერები შეედავნენ.
+</p>
+
+<p>
+1962–1963 წლებში დუბნაში მდებარე ბირთვული კვლევების გაერთიანებულმა ინსტიტუტმა 252-დან 256-მდე მასური რიცხვის მქონე იზოტოპები მიიღო. გიორსო კვლავ ამტკიცებდა, რომ 102-ე ელემენტი პირველად მისმა ჯგუფმა აღმოაჩინა. ამას წლების განმავლობაში ურთიერთბრალდებები მოჰყვა. დავა საბოლოოდ დასრულდა მას შემდეგ, რაც სუფთა და გამოყენებითი ქიმიის საერთაშორისო კავშირმა (IUPAC) აღმომჩენებად რუსი მეცნიერები აღიარა.
+</p>
+
+</div>
+
+<div class="details" id="facts">
+
+<h2>ფაქტები</h2>
+
+<div class="table-wrapper">
+<table class="facts-table">
+
+<tr>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+<th>მახასიათებელი</th>
+<th>მონაცემი</th>
+</tr>
+
+<tr>
+<td>ჯგუფი</td>
+<td>აქტინიდები</td>
+<td>დნობის ტემპერატურა</td>
+<td>827°C, 1521°F, 1100 K</td>
+</tr>
+
+<tr>
+<td>პერიოდი</td>
+<td>7</td>
+<td>დუღილის ტემპერატურა</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ბლოკი</td>
+<td>f</td>
+<td>სიმკვრივე (გ/სმ³)</td>
+<td>უცნობია</td>
+</tr>
+
+<tr>
+<td>ატომური ნომერი</td>
+<td>102</td>
+<td>ფარდობითი ატომური მასა</td>
+<td>[259]</td>
+</tr>
+
+<tr>
+<td>მდგომარეობა 20°C-ზე</td>
+<td>მყარი</td>
+<td>ძირითადი იზოტოპები</td>
+<td>²⁵⁹No</td>
+</tr>
+
+<tr>
+<td>ელექტრონული კონფიგურაცია</td>
+<td>[Rn] 5f¹⁴ 7s²</td>
+<td>CAS ნომერი</td>
+<td>10028-14-5</td>
+</tr>
+
+</table>
+</div>
+</div>
+
+</div>
+
+<aside class="photo">
+
+<div>
+<img src="Nobelium-L.jpg" alt="ნობელიუმი">
+<div class="photo-caption">ნობელიუმი (No)</div>
+</div>
+
+<div>
+<img src="Screenshot 2026-12-02 201617.png" alt="ნობელიუმის გამოსახულება">
+<div class="photo-caption">ნობელიუმის ატომური ნომერი — 102</div>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+<script>
+const historyButton = document.getElementById("historyButton");
+const factsButton = document.getElementById("factsButton");
+const history = document.getElementById("history");
+const facts = document.getElementById("facts");
+
+function toggleSection(button, section, otherButton, otherSection, label) {
+    const isOpen = section.classList.contains("show");
+
+    section.classList.toggle("show", !isOpen);
+    otherSection.classList.remove("show");
+
+    button.setAttribute("aria-expanded", String(!isOpen));
+    otherButton.setAttribute("aria-expanded", "false");
+
+    button.textContent = label + (isOpen ? " ▼" : " ▲");
+    otherButton.textContent = otherButton === historyButton ? "ისტორია ▼" : "ფაქტები ▼";
+}
+
+historyButton.addEventListener("click", () => {
+    toggleSection(historyButton, history, factsButton, facts, "ისტორია");
+});
+
+factsButton.addEventListener("click", () => {
+    toggleSection(factsButton, facts, historyButton, history, "ფაქტები");
+});
+</script>
+
+</body>
+</html>
